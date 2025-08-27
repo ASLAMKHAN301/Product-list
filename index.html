@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Product list with cart JASON</title>
+  </head>
+
+  <body class="bg-rose-50 font-red-hat overflow-hidden relative">
+    <div class="  p-5 md:p-20">
+      <!-- Desserts Cart -->
+      <div class="md:max-w-[66.6%]">
+        <h1 class="font-bold text-3xl">Desserts</h1>
+        <div
+          class="main-cont grid grid-cols-1 gap-6 md:grid-cols-3 md:grid-rows-3 mt-8"
+        ></div>
+      </div>
+
+      <!-- Add to cart -->
+      <div
+        class="container md:absolute top-20 right-20 md:max-w-[28%] rounded-md bg-white h-auto p-6"
+      >
+        <div class="w-full">
+          <p class="text-2xl font-bold text-red">
+            Your Cart ()
+          </p>
+          <!-- Empty Cart -->
+          <div class="emptyCart-cont flex flex-col items-center mt-12">
+            <img src="assets/images/illustration-empty-cart.svg" alt="" />
+            <p class="text-sm font-medium text-rose-400 text-center mt-3 mb-2">
+              Your added items will appear here
+            </p>
+          </div>
+          <!-- Cart Display -->
+          <div class="w-full cart-display hidden">
+            <!-- Items -->
+            <div class="display-desserts overflow-y-auto max-h-64">
+ 
+            </div>
+
+        <!-- Order Total -->
+            <div class="flex justify-between mt-5">
+              <p class="text-lg font-medium text-rose-500">Order Total</p>
+              <p class="text-2xl font-medium text-rose-900">$<span class="order-total"></span></p>
+            </div>
+            <div
+              class="flex items-center justify-center mt-5 py-2 bg-rose-50 space-x-2 rounded-sm"
+            >
+              <img src="assets/images/icon-carbon-neutral.svg" alt="" />
+              <p class="text-sm font-medium text-rose-500">
+                This is a
+                <span class="text-rose-900">carbon-neutral</span> delivery
+              </p>
+            </div>
+            <button class="confirm-order-btn w-full bg-red rounded-full text-white py-2 mt-5">
+              Confirm Order
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <!-- Order Confirmed -->
+    <div
+      class="bg-black bg-opacity-20 hidden backdrop-blur-md order-Confirmed absolute 
+      top-20 md:top-0 left-0 flex md:items-center md:justify-center h-full w-screen 
+      rounded-lg"
+    >
+      <div class="rounded-lg bg-white max-w-xl p-5 md:p-10 w-full my-auto ">
+        <img src="assets/images/icon-order-confirmed.svg" alt="" />
+        <p class="text-3xl font-bold mt-3 text-rose-900">Order Confirmed</p>
+        <p class="text-xl font-normal mt-2 text-rose-300">
+          When hope you enjoy your food!
+        </p>
+        <!--Order Display -->
+        <div class=" bg-rose-100 p-3 md:p-6 mt-5 rounded-md">
+          <!-- Items -->
+            <div class="flex flex-col order-display overflow-y-auto max-h-64">
+                
+              </div>
+          <div class="flex justify-between mt-5">
+            <p class="text-lg font-medium text-rose-500">Order Total</p>
+            <p class="text-2xl font-medium text-rose-900">$<span class="grand-order-total"></span></p>
+          </div>
+        </div>
+        <button class="new-button w-full bg-red rounded-full text-white py-2 mt-5">
+          Start New Order
+        </button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+
